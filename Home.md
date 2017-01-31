@@ -51,6 +51,15 @@ If you see some similar message to that:
 ``ERROR: dependencies ‘RCurl’, ‘rtracklayer’, ‘biomaRt’ are not available for package ‘GenomicFeatures’``  
 ``* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/GenomicFeatures’``  
 
+You need to manually install each dependency for package GenomicFeatures. To do it for example for RCurl put into R console:  
+biocLite("RCurl")  
+Then you can see what is the problem with instalation of that library. In our case important part of the message looks like that:
+
+``checking for curl-config... no
+Cannot find curl-config
+ERROR: configuration failed for package ‘RCurl’
+* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/RCurl’``
+ 
 ## to display the vignette
 
 click Build $ Reload in RStudio again and execute the following: 
