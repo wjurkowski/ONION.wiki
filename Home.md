@@ -29,7 +29,7 @@ To build MulEA with vignettes you need to follow instructions in Build process. 
 ### Build process  
 
 * download, update sources by cloning, pulling this repository: https://github.com/wjurkowski/ONION.git
-* Install all dependencies of ONION package:  
+* Install all dependencies of ONION package from R console:  
 source("https://bioconductor.org/biocLite.R")  
 biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corrplot", "yacca", "FRCC", "httr", "STRINGdb", "BiocCheck", "CCA", "gridExtra", "mygene", "ChemmineR", "ChemmineOB", "knitr", "rmarkdown"))  
 * open the ONION.Rproj project in R Studio 
