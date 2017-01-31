@@ -64,9 +64,9 @@ After a short research you will find that you do not have required lib on your s
 sudo apt-get install libcurl4-gnutls-dev  
 Then try to install Rcurl again by performing biocLite("RCurl") in R console.
 
-In case of XML or rtracklayer packages, the fastest way is install R package from Advanced Packaging Tool (apt). If you see message like that:
+In case of XML or rtracklayer packages, the fastest way is install R package from Advanced Packaging Tool (apt). If you see message like that:  
 ``checking for xml2-config... no``  
-``Cannot find xml2-config``
+``Cannot find xml2-config``  
 ``ERROR: configuration failed for package ‘XML’``  
 You probably should run this command in terminal:
 sudo apt-get install r-cran-xml  
