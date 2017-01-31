@@ -78,6 +78,25 @@ As you can see some R packages are available in this way. This is equivalent to 
 
 Nice approach is always reload R session. I our case just restart RStudio.
 
+Sometimes error message show you what you should do. Always read the error message carefully:  
+
+``** package ‘openssl’ successfully unpacked and MD5 sums checked``  
+``Using PKG_CFLAGS=``  
+``Using PKG_LIBS=-lssl -lcrypto``  
+``------------------------- ANTICONF ERROR ---------------------------``  
+``Configuration failed because openssl was not found. Try installing:``  
+`` * deb: libssl-dev (Debian, Ubuntu, etc)``  
+`` * rpm: openssl-devel (Fedora, CentOS, RHEL)``  
+`` * csw: libssl_dev (Solaris)``  
+`` * brew: openssl@1.1 (Mac OSX)``  
+``If openssl is already installed, check that 'pkg-config' is in your``  
+``PATH and PKG_CONFIG_PATH contains a openssl.pc file. If pkg-config``  
+``is unavailable you can set INCLUDE_DIR and LIB_DIR manually via:``  
+``R CMD INSTALL --configure-vars='INCLUDE_DIR=... LIB_DIR=...'``  
+``--------------------------------------------------------------------``  
+``ERROR: configuration failed for package ‘openssl’``  
+
+
 #### Windows
 
 #### Mac OS
