@@ -21,6 +21,7 @@ dpkg -i rstudio-1.0.136-amd64.deb
 git clone https://github.com/wjurkowski/ONION.git  
 * Install all dependencies of ONION package:  
 source("https://bioconductor.org/biocLite.R")  
+biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corrplot", "yacca", "FRCC", "httr", "STRINGdb", "BiocCheck", "CCA", "gridExtra", "mygene", "ChemmineR", "ChemmineOB", "knitr", "rmarkdown"))  
 biocLite(c("DBI", "RSQLite", "topGO", "plyr", "knitr", "rmarkdown"))  
 * Go to the run installation step of Installation paragraph. :P
 
