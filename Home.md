@@ -2,7 +2,7 @@ Welcome to the ONION wiki!
 
 ## Environment Set Up
 
-To develop, build and etc. MulEA on your own computer you have to install some necessary packages. It is also nice to set up some optional one to help you with process of developing and so on. Optional steps are with asterix *.
+To develop, build and etc. ONION on your own computer you have to install some necessary packages. It is also nice to set up some optional one to help you with process of developing and so on. Optional steps are with asterix *.
 
 ### Ubuntu (Debian)
 
