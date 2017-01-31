@@ -68,9 +68,11 @@ In case of XML or rtracklayer packages, the fastest way is install R package fro
 ``checking for xml2-config... no``  
 ``Cannot find xml2-config``  
 ``ERROR: configuration failed for package ‘XML’``  
-You probably should run this command in terminal:
+You probably should run this command in terminal:  
 sudo apt-get install r-cran-xml  
-As you can see some R packages are available in this way. 
+As you can see some R packages are available in this way.  
+
+
 ## Display the vignette
 
 click Build $ Reload in RStudio again and execute the following: 
