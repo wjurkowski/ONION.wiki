@@ -114,7 +114,4 @@ You can localized where package is installed by find.package("BiocCheck").
 
 #### Mac OS
 
-## Display the vignette
 
-click Build $ Reload in RStudio again and execute the following: 
-vignette("ONION")
