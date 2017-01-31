@@ -38,10 +38,12 @@ biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corr
 install.packages(c("devtools", "roxygen2"))  
 devtools::install_github("hadley/devtools", force = TRUE)  
 library(devtools)  
-devtools::build_vignettes()  
+devtools::build(vignettes = FALSE)  
+devtools::install(reload = TRUE, build_vignettes = FALSE)  
+library(ONION)  
+vignette(ONION)  
 
-then click Build $ Reload in RStudio under Build tab. After that follow with:  
-devtools::build_vignettes()
+You can also build it with vignettes, but it could be harder. So please use proposed way of building.
 
 
 ### Known problems
