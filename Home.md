@@ -106,6 +106,8 @@ Similar case is with BiocCheck package, you need to read with understanding ;) :
 ``yourself to a directory on your PATH, making sure it is executable. See``  
 ``the BiocCheck vignette for more information.``  
 
+You can localized where package is installed by find.package("BiocCheck").
+
 #### Windows
 
 #### Mac OS
