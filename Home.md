@@ -55,8 +55,8 @@ You need to manually install each dependency for package GenomicFeatures. To do 
 biocLite("RCurl")  
 Then you can see what is the problem with instalation of that library. In our case important part of the message looks like that:
 
-``checking for curl-config... no
-Cannot find curl-config
+``checking for curl-config... no``  
+``Cannot find curl-config``  
 ERROR: configuration failed for package ‘RCurl’
 * removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/RCurl’``
  
