@@ -46,6 +46,8 @@ devtools::build_vignettes()
 
 ### Known problems
 
+#### Ubuntu (Debian)
+
 If you see some similar message to that:
 
 ``ERROR: dependencies ‘RCurl’, ‘rtracklayer’, ‘biomaRt’ are not available for package ‘GenomicFeatures’``  
@@ -76,6 +78,9 @@ As you can see some R packages are available in this way. This is equivalent to 
 
 Nice approach is always reload R session. I our case just restart RStudio.
 
+#### Windows
+
+#### Mac OS
 
 ## Display the vignette
 
