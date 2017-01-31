@@ -29,7 +29,7 @@ biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corr
 
 To build MulEA with vignettes you need to follow instructions below:
 
-* download sources by pulling this repo https://github.com/TGAC/Mulea
+* download sources by cloning, pulling this repository: https://github.com/TGAC/Mulea
 * open the Mulea.Rproj project in R Studio 
 * build package
 
