@@ -35,7 +35,7 @@ biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corr
 * open the ONION.Rproj project in R Studio 
 * build package
 
-install.packages(c("devtools", "roxygen2", "testthat", "knitr", "rmarkdown"))  
+install.packages(c("devtools", "roxygen2"))  
 devtools::install_github("hadley/devtools", force = TRUE)  
 library(devtools)  
 devtools::build_vignettes()  
