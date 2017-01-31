@@ -64,20 +64,7 @@ After a short research you will find that you do not have required lib on your s
 sudo apt-get install libcurl4-gnutls-dev  
 Then try to install Rcurl again by performing biocLite("RCurl") in R console.
 
-## to display the vignette
+## Display the vignette
 
 click Build $ Reload in RStudio again and execute the following: 
-vignette("MulEA")
-
-## Known Problems
-
-### rJava problem
-
-Create the file /etc/ld.so.conf.d/java.conf with the following entries:  
-/usr/lib/jvm/java-8-oracle/jre/lib/amd64  
-/usr/lib/jvm/java-8-oracle/jre/lib/amd64/server
-
-sudo ldconfig  
-apt-get install r-cran-rjava  
-R CMD javareconf  
-
+vignette("ONION")
