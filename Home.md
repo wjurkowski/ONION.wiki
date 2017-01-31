@@ -72,7 +72,9 @@ In case of XML or rtracklayer packages, the fastest way is install R package fro
 
 You probably should run this command in terminal:  
 sudo apt-get install r-cran-xml  
-As you can see some R packages are available in this way.  
+As you can see some R packages are available in this way. This is equivalent to install.packages("XML") or biocLite("XML"). It mean that you shouldn't run this commands again in R console.
+
+Nice approach is always reload R session. I our case just restart RStudio.
 
 
 ## Display the vignette
