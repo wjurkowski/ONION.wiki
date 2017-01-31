@@ -96,6 +96,8 @@ Sometimes error message show you what you should do. Always read the error messa
 ``--------------------------------------------------------------------``  
 ``ERROR: configuration failed for package ‘openssl’``  
 
+As it is included into error message you need to install libssl-dev:  
+sudo apt-get install libssl-dev  
 
 #### Windows
 
