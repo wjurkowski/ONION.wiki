@@ -26,7 +26,7 @@ git clone https://github.com/wjurkowski/ONION.git
 
 To build MulEA with vignettes you need to follow instructions below:
 
-* download, update sources by cloning, pulling this repository: https://github.com/TGAC/Mulea
+* download, update sources by cloning, pulling this repository: https://github.com/wjurkowski/ONION.git
 * Install all dependencies of ONION package:  
 source("https://bioconductor.org/biocLite.R")  
 biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corrplot", "yacca", "FRCC", "httr", "STRINGdb", "BiocCheck", "CCA", "gridExtra", "mygene", "ChemmineR", "ChemmineOB", "knitr", "rmarkdown"))  
