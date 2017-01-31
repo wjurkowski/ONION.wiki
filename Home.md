@@ -24,7 +24,9 @@ git clone https://github.com/wjurkowski/ONION.git
 
 ## Build
 
-To build MulEA with vignettes you need to follow instructions below:
+To build MulEA with vignettes you need to follow instructions in Build process. Some known issues are describe in Known problems part.
+
+### Build process  
 
 * download, update sources by cloning, pulling this repository: https://github.com/wjurkowski/ONION.git
 * Install all dependencies of ONION package:  
@@ -42,7 +44,7 @@ then click Build $ Reload in RStudio under Build tab. After that follow with:
 devtools::build_vignettes()
 
 
-## Known problems:
+### Known problems
 
 ERROR: dependencies ‘RCurl’, ‘rtracklayer’, ‘biomaRt’ are not available for package ‘GenomicFeatures’
 * removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/GenomicFeatures’
