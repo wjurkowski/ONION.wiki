@@ -17,9 +17,9 @@ apt-get install libopenblas-base
 * Install RStudio*:  
 Go to https://www.rstudio.com/products/rstudio/download/ and download for example rstudio-1.0.136-amd64.deb  
 dpkg -i rstudio-1.0.136-amd64.deb  
-* Get sources of MulEA project (Galaxy plug-in, Knowledge DB scripts, R package):  
-git clone https://github.com/TGAC/Mulea.git  
-* Install all dependencies of MulEA package:  
+* Get sources of ONION project:  
+git clone https://github.com/wjurkowski/ONION.git  
+* Install all dependencies of ONION package:  
 source("https://bioconductor.org/biocLite.R")  
 biocLite(c("DBI", "RSQLite", "topGO", "plyr", "knitr", "rmarkdown"))  
 * Go to the run installation step of Installation paragraph. :P
