@@ -17,12 +17,9 @@ apt-get install libopenblas-base
 * Install RStudio*:  
 Go to https://www.rstudio.com/products/rstudio/download/ and download for example rstudio-1.0.136-amd64.deb  
 dpkg -i rstudio-1.0.136-amd64.deb  
-* Get sources of ONION project:  
+* Install GIT and get sources of ONION project:  
+sudo apt-get install git  
 git clone https://github.com/wjurkowski/ONION.git  
-* Install all dependencies of ONION package:  
-source("https://bioconductor.org/biocLite.R")  
-biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corrplot", "yacca", "FRCC", "httr", "STRINGdb", "BiocCheck", "CCA", "gridExtra", "mygene", "ChemmineR", "ChemmineOB", "knitr", "rmarkdown"))  
-* Go to the build package step of Build paragraph please. :P
 
 
 ## Build
@@ -30,6 +27,9 @@ biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corr
 To build MulEA with vignettes you need to follow instructions below:
 
 * download sources by cloning, pulling this repository: https://github.com/TGAC/Mulea
+* Install all dependencies of ONION package:  
+source("https://bioconductor.org/biocLite.R")  
+biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corrplot", "yacca", "FRCC", "httr", "STRINGdb", "BiocCheck", "CCA", "gridExtra", "mygene", "ChemmineR", "ChemmineOB", "knitr", "rmarkdown"))  
 * open the Mulea.Rproj project in R Studio 
 * build package
 
@@ -40,6 +40,16 @@ devtools::build_vignettes()
 
 then click Build $ Reload in RStudio under Build tab. After that follow with:  
 devtools::build_vignettes()
+
+
+## Known problems:
+
+ERROR: dependencies ‘RCurl’, ‘rtracklayer’, ‘biomaRt’ are not available for package ‘GenomicFeatures’
+* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/GenomicFeatures’
+ERROR: dependency ‘RCurl’ is not available for package ‘STRINGdb’
+* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/STRINGdb’
+ERROR: dependencies ‘GenomicFeatures’, ‘httr’ are not available for package ‘mygene’
+* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/mygene’
 
 ## to display the vignette
 
