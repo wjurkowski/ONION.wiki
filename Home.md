@@ -47,11 +47,7 @@ devtools::build_vignettes()
 ### Known problems
 
 ERROR: dependencies ‘RCurl’, ‘rtracklayer’, ‘biomaRt’ are not available for package ‘GenomicFeatures’
-* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/GenomicFeatures’
-ERROR: dependency ‘RCurl’ is not available for package ‘STRINGdb’
-* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/STRINGdb’
-ERROR: dependencies ‘GenomicFeatures’, ‘httr’ are not available for package ‘mygene’
-* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/mygene’
+``* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/GenomicFeatures’``
 
 ## to display the vignette
 
