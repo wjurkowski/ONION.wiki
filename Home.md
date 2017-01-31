@@ -60,7 +60,7 @@ Then you can see what is the problem with instalation of that library. In our ca
 ``ERROR: configuration failed for package ‘RCurl’``  
 ``* removing ‘/usr/users/TGAC_ga002/turekc/R/x86_64-pc-linux-gnu-library/3.3/RCurl’``  
  
-After a short research you will find that you do not have required lib on your system. In this case you need to do it by run this command in terminal:  
+After a short research you will find that you do not have required lib on your system. In this case you need to install it by run this command in terminal:  
 sudo apt-get install libcurl4-gnutls-dev  
 Then try to install Rcurl again by performing biocLite("RCurl") in R console.
 
