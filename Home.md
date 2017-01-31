@@ -22,16 +22,16 @@ git clone https://github.com/wjurkowski/ONION.git
 * Install all dependencies of ONION package:  
 source("https://bioconductor.org/biocLite.R")  
 biocLite(c("igraph", "plyr", "RCurl", "RJSONIO", "XML", "testthat", "pls", "corrplot", "yacca", "FRCC", "httr", "STRINGdb", "BiocCheck", "CCA", "gridExtra", "mygene", "ChemmineR", "ChemmineOB", "knitr", "rmarkdown"))  
-* Go to the run installation step of Installation paragraph please. :P
+* Go to the build package step of Build paragraph please. :P
 
 
-## Installation
+## Build
 
 To build MulEA with vignettes you need to follow instructions below:
 
 * download sources by pulling this repo https://github.com/TGAC/Mulea
 * open the Mulea.Rproj project in R Studio 
-* run installation
+* build package
 
 install.packages(c("devtools", "roxygen2", "testthat", "knitr", "rmarkdown"))  
 devtools::install_github("hadley/devtools", force = TRUE)  
