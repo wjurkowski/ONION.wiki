@@ -99,6 +99,13 @@ Sometimes error message show you what you should do. Always read the error messa
 As it is included into error message you need to install libssl-dev:  
 sudo apt-get install libssl-dev  
 
+Similar case is with BiocCheck package, you need to read with understanding ;) :  
+
+``Failed to copy the script/BiocCheck script to /usr/lib/R/bin. If you``  
+``want to be able to run 'R CMD BiocCheck' you'll need to copy it``  
+``yourself to a directory on your PATH, making sure it is executable. See``  
+``the BiocCheck vignette for more information.``  
+
 #### Windows
 
 #### Mac OS
