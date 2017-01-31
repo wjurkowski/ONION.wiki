@@ -110,6 +110,12 @@ Similar case is with BiocCheck package, you need to read with understanding ;) :
 
 You can localized where package is installed by find.package("BiocCheck").
 
+Problems related to openbabel are solvable by:  
+sudo apt-get install openbabel  
+sudo apt-get install libchemistry-openbabel-perl  
+sudo apt-get install libopenbabel-dev  
+
+
 #### Windows
 
 #### Mac OS
