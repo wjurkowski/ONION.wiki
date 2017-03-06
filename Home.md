@@ -24,7 +24,7 @@ git clone https://github.com/wjurkowski/ONION.git
 
 ## Build
 
-To build MulEA with vignettes you need to follow instructions in Build process. Some known issues are describe in Known problems part.
+To build ONION with vignettes you need to follow instructions in Build process. Some known issues are describe in Known problems part.
 
 ### Build process  
 
