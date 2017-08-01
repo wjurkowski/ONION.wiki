@@ -46,7 +46,7 @@ vignette("ONION")
 You can also build it with vignettes, but it could be harder. So please use proposed way of building.
 
 
-#### Windows
+### Windows
 
 * Install R on your machine:  
 Download and install appropriate file from https://cran.r-project.org/bin/windows/base/
@@ -59,7 +59,7 @@ git clone https://github.com/wjurkowski/ONION.git
 To build ONION follow the instructions in Build process.
 
 
-#### Mac OS
+### Mac OS
 * Install R on your machine:  
 Download and install appropriate file from https://cran.r-project.org/
 * Install RStudio*:  
