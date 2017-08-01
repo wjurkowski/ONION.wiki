@@ -4,7 +4,7 @@ Welcome to the ONION wiki!
 
 To develop, build and etc. ONION on your own computer you have to install some necessary packages. It is also nice to set up some optional one to help you with process of developing and so on. Optional steps are with asterix *.
 
-### Ubuntu (Debian)
+### Ubuntu Precise Pangolin (Debian)
 
 * Install R on your machine:  
 sudo su  
@@ -41,9 +41,34 @@ library(devtools)
 devtools::build(vignettes = FALSE)  
 devtools::install(reload = TRUE, build_vignettes = FALSE)  
 library(ONION)  
-vignette(ONION)  
+vignette("ONION")  
 
 You can also build it with vignettes, but it could be harder. So please use proposed way of building.
+
+
+#### Windows
+
+* Install R on your machine:  
+Download and install appropriate file from https://cran.r-project.org/bin/windows/base/
+* Install RStudio*:  
+Go to https://www.rstudio.com/products/rstudio/download/ and download RStudio for Windows
+* Install GIT and get sources of ONION project:  
+Download GIT from https://desktop.github.com/
+git clone https://github.com/wjurkowski/ONION.git  
+
+To build ONION follow the instructions in Build process.
+
+
+#### Mac OS
+* Install R on your machine:  
+Download and install appropriate file from https://cran.r-project.org/
+* Install RStudio*:  
+Go to https://www.rstudio.com/products/rstudio/download/ and download RStudio for MacOS  
+* Install GIT and get sources of ONION project:  
+Download GIT from https://desktop.github.com/
+git clone https://github.com/wjurkowski/ONION.git
+
+To build ONION follow the instructions in Build process.
 
 
 ### Known problems
@@ -114,10 +139,3 @@ Problems related to openbabel are solvable by:
 sudo apt-get install openbabel  
 sudo apt-get install libchemistry-openbabel-perl  
 sudo apt-get install libopenbabel-dev  
-
-
-#### Windows
-
-#### Mac OS
-
-
